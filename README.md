@@ -126,9 +126,9 @@ const char* writeAPIKey = "SUA_API_KEY";
 4. Observe a cor do LED RGB para identificar o estado da lixeira.
 5. Acompanhe os dados remotamente através do ThingSpeak.
 
-## Diagrama ou Foto do Circuito
+## vídeo do Circuito
 
-O diagrama elétrico e as fotos da montagem serão adicionados em futuras atualizações do projeto.
+- [Link do vídeo](https://github.com/Team-Two-Maker/pico-sdk-PT-BR-/blob/main/README.md)
 
 ## 👩‍💻 Autora
 
