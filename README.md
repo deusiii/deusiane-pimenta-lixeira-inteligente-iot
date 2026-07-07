@@ -128,7 +128,7 @@ const char* writeAPIKey = "SUA_API_KEY";
 
 ## vídeo do Circuito
 
-- [Link do vídeo](https://drive.google.com/file/d/1vz3ODsqVBXVFEM01nTiaUAWpsk-c5HjR/view?usp=drivesdk)
+- [Link do vídeo](https://drive.google.com/file/d/1vz3ODsqVBXVFEM01nTiaUAWpsk-c5HjR/view?usp=drivesdk](https://drive.google.com/file/d/1vz3ODsqVBXVFEM01nTiaUAWpsk-c5HjR/view?usp=sharing))
 
 ## 👩‍💻 Autora
 
