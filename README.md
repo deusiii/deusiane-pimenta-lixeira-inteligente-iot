@@ -128,7 +128,7 @@ const char* writeAPIKey = "SUA_API_KEY";
 
 ## vídeo do Circuito
 
-- [Link do vídeo](https://github.com/Team-Two-Maker/pico-sdk-PT-BR-/blob/main/README.md)
+- [Link do vídeo](https://drive.google.com/file/d/1vz3ODsqVBXVFEM01nTiaUAWpsk-c5HjR/view?usp=drivesdk)
 
 ## 👩‍💻 Autora
 
